@@ -1,0 +1,20 @@
+{
+  "workflow_id": "ea0db6e5",
+  "current_stage": "screening",
+  "topic": "quantum computing",
+  "candidate_papers": 5,
+  "accepted_paper_ids": [],
+  "rejected_paper_ids": [
+    "doc_40539e2e",
+    "doc_6bf81a72",
+    "doc_8c750735",
+    "doc_d4befe0e",
+    "doc_b79d9e7c"
+  ],
+  "total_screened": 5,
+  "total_accepted": 0,
+  "total_rejected": 5,
+  "screening_count": 5,
+  "deep_read_count": 0,
+  "survey_state": null
+}
